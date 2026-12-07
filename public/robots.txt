@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/aistudio/*.html$
+
+Sitemap: https://yassinebusiness45556-create.github.io/DC-YOUSSEF/sitemap.xml

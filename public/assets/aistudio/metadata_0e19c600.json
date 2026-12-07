@@ -1,0 +1,6 @@
+{
+  "name": "Horizon Smile - Centre Dentaire Dr. Youssef Ait Ouzdi",
+  "description": "مركز طب وتجميل الأسنان ابتسامة الأفق بمراكش بإشراف الدكتور يوسف أيت أوزدي - المحاميد مراكش. تبييض، هوليوود سمايل، زراعة وعلاج الأسنان بأحدث التقنيات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
